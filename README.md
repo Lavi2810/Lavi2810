@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-My name is Romanescu Lavinia-Mihaela. I am a second year computer engineering student, who is excited to begin her corporate journey. I love games, I am passionate about game developing or software developing in general, looking forward to put my teamwork and communication skills in practice and learn new soft and hard skills. I know programming languages like Python, C, C++, Java
+My name is Romanescu Lavinia-Mihaela. I am a third year computer engineering student, who is excited to begin her corporate journey. I love games, I am passionate about game developing or software developing in general, looking forward to put my teamwork and communication skills in practice and learn new soft and hard skills. I know programming languages like Python, C, C++, Java
 
 
 ## 🌐 Socials:
